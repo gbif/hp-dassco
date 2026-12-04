@@ -1,6 +1,10 @@
 title: Resources
 description: DaSSCo develops software tools for digitisation of natural history collections which we make available online.
 
+transcription:
+    name: DaSSCo Transcription Platform
+    description: DaSSCo has developed an open source web-based transcription platform in collaboration with Joaquim Santos.
+
 github:
   name: Github
   description: Overview of all Github repositories developed by DaSSCo and NHMD.
