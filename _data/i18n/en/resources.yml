@@ -2,14 +2,17 @@ title: Resources
 description: DaSSCo develops software tools for digitisation of natural history collections which we make available online.
 
 transcription:
+    url: https://github.com/NHMDenmark/transcribe
     name: DaSSCo Transcription Platform
     description: DaSSCo has developed an open source web-based transcription platform in collaboration with Joaquim Santos.
 
 github:
+  url: https://github.com/NHMDenmark/
   name: Github
   description: Overview of all Github repositories developed by DaSSCo and NHMD.
 
 hosted-portal:
+    url: https://github.com/gbif/hp-dassco
     name: Website sources
     description: This website is a <a href="https://www.gbif.org/hosted-portals">GBIF hosted portal</a> and the source code is available in Github.
 
